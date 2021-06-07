@@ -4,7 +4,7 @@
 
 ## Table of Contents
 
-- [HomePage](#homepage)
+- [HomePage](#home-page)
 
 
 
