@@ -6,6 +6,10 @@
 
 - [HomePage](#home-page)
 
+## Introduction
+
+Personal Project ini di buat dengan Angular, Material Design, Ui Kit, Firestore Database serta Storage dari Firebase
+
 
 Menggunakan angular, Material Design, 
 
@@ -31,6 +35,11 @@ pada halaman ini berisi
 ## Login
 
 ![image](https://user-images.githubusercontent.com/70864247/121171651-f4997980-c880-11eb-857e-0edb42008204.png)
+
+
+## Admin/Product
+
+![image](https://user-images.githubusercontent.com/70864247/121210304-c4b09d00-c8a5-11eb-818d-8ace348c4458.png)
 
 
 ## Shop Page
