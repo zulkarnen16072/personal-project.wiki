@@ -18,3 +18,14 @@ pada halaman ini berisi
 
 
 - slide show milik [Ui kit](https://getuikit.com/)
+
+- Button ``shop`` untuk menuju halaman halaman [shop](#shop)
+
+
+
+## Shop Page
+
+
+
+
+
