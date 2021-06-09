@@ -47,7 +47,7 @@ pada halaman ini berisi
 
 - Button ``shop`` untuk menuju halaman halaman [shop](#shop-page)
 
-- Button jika kondisi belum login ``sign in`` dan ``sign out`` jika kondisi telah login
+- Button ``sign in`` jika terdeteksi belum login dan ``sign out`` jika kondisi telah login
 
 
 
