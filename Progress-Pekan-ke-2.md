@@ -14,7 +14,9 @@
 
 Personal Project ini di buat dengan Angular yang mengandung CRUD, Autentikasi dan lainnya.
 
-lihat [Github Page](https://zulkarnen16072.github.io/deploy/).
+lihat [Github Page](https://zulkarnen16072.github.io/deploy/). 
+
+Gunakan email ``admin@test.com`` dan password ``password`` untuk masuk ke halaman admin
 
 Repository [Personal Project](https://github.com/zulkarnen16072/personal-project)
 
