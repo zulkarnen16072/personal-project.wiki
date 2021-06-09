@@ -71,9 +71,9 @@ pada halaman ini berisi
 
 ![image](https://user-images.githubusercontent.com/70864247/121171587-de8bb900-c880-11eb-9e94-8652d13ca73e.png)
 
+Halaman ini berisi card yang dengan konten nama, gambar dan deskripsi produk.
 
-
-
+Pada side bar terdapat _button_ untuk mem-_filter_ product sesuai dengan kategori
 
 
 
