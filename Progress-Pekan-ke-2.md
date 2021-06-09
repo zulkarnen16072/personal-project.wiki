@@ -8,22 +8,30 @@
 - [What's included](#whats-included)
 - [Pages](#pages)
 
+---
+
 ## Introduction
 
-Personal Project ini di buat dengan Angular yang mengandung CRUD, Autentikasi dan banyak lagi.
+Personal Project ini di buat dengan Angular yang mengandung CRUD, Autentikasi dan lainnya.
 
-lihat [Github Page](https://zulkarnen16072.github.io/zul-deploy/)
+lihat [Github Page](https://zulkarnen16072.github.io/deploy/).
+
+Repository [Personal Project](https://github.com/zulkarnen16072/personal-project)
+
+---
 
 ## What's included
 
 - CRUD Create, Read, Update dan Delete Products
 - Autentikasi dengan Fireauth
-- Firestore Database serta Storage dari Firebase
+- Database Firestore serta Storage dari Firebase
 - Material Design
+
+---
 
 ## Pages
 
-## Home Page
+### Home Page
 
 ![image](https://user-images.githubusercontent.com/70864247/121171486-c1ef8100-c880-11eb-9273-13e119b6c2d3.png)
 
@@ -41,21 +49,21 @@ pada halaman ini berisi
 
 
 
-## Login
+### Login
 
 ``/login``
 
 ![image](https://user-images.githubusercontent.com/70864247/121171651-f4997980-c880-11eb-857e-0edb42008204.png)
 
 
-## Admin/Product
+### Admin/Product
 
 ``admin/product``
 
 ![image](https://user-images.githubusercontent.com/70864247/121210304-c4b09d00-c8a5-11eb-818d-8ace348c4458.png)
 
 
-## Shop Page
+### Shop Page
 
 ``home/shop``
 
