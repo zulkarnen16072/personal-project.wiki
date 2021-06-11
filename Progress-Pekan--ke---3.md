@@ -1,5 +1,8 @@
 
-## Membuat Halaman Dashboard
+### Membuat Halaman Dashboard
+
+![image](https://user-images.githubusercontent.com/70864247/121675002-fcedf080-cadc-11eb-9eb7-a4d20292b3a2.png)
+
 
 
 ### Update Login Page
@@ -8,6 +11,6 @@
 
 
 
-### Update Page Register
+### Update Register Page
 
 ![image](https://user-images.githubusercontent.com/70864247/121535598-81346b00-ca2c-11eb-8c98-97abae315637.png)
