@@ -1,15 +1,15 @@
 
 ## Introduction
 
-Lanjutan laporan personal dari yang [sebelumnya](https://github.com/zulkarnen16072/personal-project/wiki/Progress-Pekan-ke-2)
+Lanjutan laporan personal dari pekan [sebelumnya](https://github.com/zulkarnen16072/personal-project/wiki/Progress-Pekan-ke-2)
 
 Pada pekan ke-3, penulis mengupdate beberapa halaman dari segi layout dan menambahkan konten pada halaman [dashboard](#membuat-halaman-dashboard) 
 
-lihat [Github Page](https://zulkarnen16072.github.io/deploy/). 
+Untuk melihat hasil deploy pekan ke-3, bisa dilihat pada halaman [Github Pages](https://zulkarnen16072.github.io/deploy/). 
 
 Gunakan email ``admin@test.com`` dan password ``password`` untuk masuk ke halaman admin
 
-Repository [Personal Project](https://github.com/zulkarnen16072/personal-project)
+Berikut repository [Personal Project](https://github.com/zulkarnen16072/personal-project)
 
 ---
 
