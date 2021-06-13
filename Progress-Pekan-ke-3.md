@@ -21,6 +21,7 @@ Pada halaman ini, berisi informasi jumlah produk dan informasi admin yang sedang
 
 ![image](https://user-images.githubusercontent.com/70864247/121674576-6d484200-cadc-11eb-8224-ea9b8926c2d6.png)
 
+Update halaman login yang [sebelumnya](https://github.com/zulkarnen16072/personal-project/wiki/Progress-Pekan-ke-2#login) 
 
 
 ### Update Register Page
