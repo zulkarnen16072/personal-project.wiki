@@ -1,7 +1,9 @@
 
 ## Introduction
 
-Personal Project ini di buat dengan Angular yang mengandung CRUD, Autentikasi dan lainnya.
+Lanjutan laporan personal dari yang [sebelumnya](https://github.com/zulkarnen16072/personal-project/wiki/Progress-Pekan-ke-2)
+
+Pada pekan ke-3, penulis mengupdate beberapa halaman dari segi layout dan menambahkan konten pada halaman [dashboard](#membuat-halaman-dashboard) 
 
 lihat [Github Page](https://zulkarnen16072.github.io/deploy/). 
 
