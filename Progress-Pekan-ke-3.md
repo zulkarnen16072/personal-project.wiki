@@ -15,7 +15,7 @@ Repository [Personal Project](https://github.com/zulkarnen16072/personal-project
 
 ![image](https://user-images.githubusercontent.com/70864247/121675002-fcedf080-cadc-11eb-9eb7-a4d20292b3a2.png)
 
-
+Pada halaman ini, berisi informasi jumlah produk dan informasi admin yang sedang login serta waktu bergabung
 
 ### Update Login Page
 
