@@ -1,3 +1,20 @@
+## Introduction
+
+Lanjutan laporan personal dari pekan [sebelumnya](https://github.com/zulkarnen16072/personal-project/wiki/Progress-Pekan-ke-3)
+
+Pada pekan ke-4, menambahkan beberapa halaman dari dialog konfirmasi: [konfirmasi-hapus](#konfirmasi-hapus),  [konfirmasi-sign out](#konfirmasi-sign-out)
+
+Membuat [notifikasi](#membuat-notifikasi) menggunakan snackbar
+
+Untuk melihat hasil deploy terkini, bisa dilihat pada halaman [Github Pages](https://zulkarnen16072.github.io/deploy/). 
+
+Gunakan email ``admin@test.com`` dan password ``password`` untuk masuk ke halaman admin
+
+Untuk melihat repository pada projek ini, bisa di lihat di [Personal Project](https://github.com/zulkarnen16072/personal-project)
+
+---
+
+
 ## Membuat Dialog Konfirmasi Hapus & Sign Out
 
 ### Konfirmasi Hapus 
@@ -14,3 +31,4 @@
 
 ## Membuat Notifikasi
 
+![image](https://user-images.githubusercontent.com/70864247/122303506-dfca7f00-cf2d-11eb-8458-25e034d0d8c0.png)
