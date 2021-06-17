@@ -2,15 +2,18 @@
 
 Lanjutan laporan personal dari pekan [sebelumnya](https://github.com/zulkarnen16072/personal-project/wiki/Progress-Pekan-ke-3)
 
-Pada pekan ke-4, menambahkan beberapa halaman dari dialog konfirmasi: [konfirmasi-hapus](#konfirmasi-hapus),  [konfirmasi-sign out](#konfirmasi-sign-out)
+Pada pekan ke-4, menambahkan beberapa fitur yaitu:
 
-Membuat [notifikasi](#membuat-notifikasi) menggunakan snackbar
+- Membuat dialog konfirmasi: [konfirmasi-hapus](#konfirmasi-hapus),  [konfirmasi-sign out](#konfirmasi-sign-out)
 
-Untuk melihat hasil deploy terkini, bisa dilihat pada halaman [Github Pages](https://zulkarnen16072.github.io/deploy/). 
+- Membuat [notifikasi](#membuat-notifikasi).<br>
 
-Gunakan email ``admin@test.com`` dan password ``password`` untuk masuk ke halaman admin
 
-Untuk melihat repository pada projek ini, bisa di lihat di [Personal Project](https://github.com/zulkarnen16072/personal-project)
+ Untuk melihat hasil deploy terkini, bisa dilihat pada halaman [Github Pages](https://zulkarnen16072.github.io/deploy/)
+
+ Gunakan email ``admin@test.com`` dan password ``password`` untuk masuk ke halaman admin
+
+ Untuk melihat repository pada projek ini, bisa di lihat di [Personal Project](https://github.com/zulkarnen16072/personal-project)
 
 ---
 
@@ -32,3 +35,5 @@ Untuk melihat repository pada projek ini, bisa di lihat di [Personal Project](ht
 ## Membuat Notifikasi
 
 ![image](https://user-images.githubusercontent.com/70864247/122303506-dfca7f00-cf2d-11eb-8458-25e034d0d8c0.png)
+
+Pada halaman ini, penulis membuat notifikasi dengan menggunakan component [Snackbar](https://material.angular.io/components/snack-bar/overview). Sebagai contoh seperti gambar di atas terdapat notifikasi ``Login Berhasil``
