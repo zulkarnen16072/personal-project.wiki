@@ -12,6 +12,8 @@
 
 ## Membuat Tooltip pada Icon Sign
 
+Pada icon ini akan muncul ``tooltip`` yang memberitahu "email user" jika sudah _sign in_ atau "sign in" jika belum sign in
+
 ### Tooltip ketika sign in
 
 ![on-sign-in](https://user-images.githubusercontent.com/70864247/123215416-9dd3a700-d4f2-11eb-9790-03a55e730885.png)
@@ -20,4 +22,3 @@
 
 ![ketika-!sign-in](https://user-images.githubusercontent.com/70864247/123215582-d1aecc80-d4f2-11eb-9470-df4ea87710fa.png)
 
-Pada icon ini akan muncul ``tooltip`` yang memberitahu "email user" jika sudah _sign in_ atau "sign in" jika belum sign in
