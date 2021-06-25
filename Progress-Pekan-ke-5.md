@@ -10,6 +10,8 @@ Pada pekan ke-5, terdapat tambahan dan update fitur, seperti:
 
 - Otentikasi untuk akses halaman ```admin```
 
+- Membuat _query_ untuk mencari product dengan kategori _long pants_ di firebstore
+
 
  Untuk melihat hasil deploy terkini, bisa dilihat pada halaman [Github Pages](https://zulkarnen16072.github.io/deploy/)
 
